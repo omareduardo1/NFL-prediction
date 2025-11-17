@@ -1,6 +1,10 @@
 # 🏈 NFL Big Data Bowl 2026  
 ### **Hybrid Physics Model + Dual Transformers + Global Fusion Network**
 
+![Python](https://img.shields.io/badge/Python-3.10-blue?logo=python)
+![PyTorch](https://img.shields.io/badge/PyTorch-2.3-red?logo=pytorch)
+![Kaggle](https://img.shields.io/badge/Kaggle-Competition-blue?logo=kaggle)
+
 This repository contains a full end-to-end solution for the **NFL Big Data Bowl 2026 (Kaggle Official Competition)**. 
 Link: https://www.kaggle.com/competitions/nfl-big-data-bowl-2026-prediction
  
