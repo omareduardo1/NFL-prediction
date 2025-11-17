@@ -51,7 +51,7 @@ Specialization:
 ### 🧠 **3. Global Fusion Network**
 
 A lightweight Transformer encoder that learns **mixture weights** for:
-[ physics , offense_residual , defense_residual ]
+[physics , offense_residual , defense_residual]
 
 Softmax ensures:
 - stable mixing  
