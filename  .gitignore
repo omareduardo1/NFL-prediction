@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.env
+.venv
+venv/
+.env*/
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data
+data/
+kaggle/
+input/
+*.csv
+
+# Model weights / checkpoints
+*.pt
+*.pth
+checkpoints/
+
+# Plots / large artifacts
+figures/*.png
+figures/*.pdf
